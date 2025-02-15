@@ -2,7 +2,7 @@
 
 # Lab 3 – Transistors as Switches
 
-*By: Chloe Osborne*
+*By: Chloe Osborne and Emily Mallory*
 
 **Submitted 2/1_/2025** 
 
