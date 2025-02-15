@@ -110,7 +110,7 @@ Chloe
 
 **Discussion Question 1:** What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED? 
 
-Chloe
+The fast setting of the motor caused the voltage drop across the transistor to __
 
 **Discussion Question 2:** How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required? 
 
