@@ -22,34 +22,42 @@ Description
 - A 1kΩ trimmer potentiometer 
 - A TIP31C transistor
 
+![image](https://github.com/user-attachments/assets/59985d22-0cc1-4650-a439-d932a24643a5)
 > Picture 1; Digital Multimeter 
 
+![image](https://github.com/user-attachments/assets/85e700c2-cb4a-4899-abbe-51467c618c86)
 > Picture 2; DC Power Supply
+
+![image](https://github.com/user-attachments/assets/87a82794-7fe0-425e-9bee-fffc900aed3c)
+> Picture 3; All other testing equipment: resistors, LED, electric motor, NTE 125 diode, 1kΩ potentiometer, TIP31C transistor (no sliding switch)
 
 
 # Test Procedures
   
-This lab is split into two different parts 
+This lab is split into two different parts, Part 1 focusing on 
 
 ## Part 1- LED Driving Circuits 
 
-### Step 1 
+### Step 1: Gather the resistors given and test their actual values vs expected. Make sure they fall in tolerance, making note if they do not.
 
+### Step 2: 
 
+### Step 3: 
 
-### Step 2 
+### Step 4:
 
-Step 2 Description 
+### Step 5:
 
-
-### Step 3 
 
 ## Part 2- Motor Driving Circuit 
 
 ### Step 1: Build the circuit shown below and
+
+### Step 2:
+
+### Step 3:
+
  
-
-
 # Results 
 
 ### 1. The results obtained for step 1 of this lab are shown in the table below. 
@@ -93,11 +101,25 @@ The results of all five tables above show that
 
 **Discussion Question 2:** The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?  
 
+Lalallalalalalalalalalalalalalalalalalalalalalalalalalallaalallaalal
+
 Use the fine control in the power supply to make sure the transistor is in the saturation region. What should you see happen to IC as you change the voltage? 
+
+Lalallalalalalalalalalalalalalalalalalalalalalalalalalallaalallaalal
+
+
 ### Part 2 Discussion Questions
 
 **Discussion Question 1:** What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED? 
 
+Lalallalalalalalalalalalalalalalalalalalalalalalalalalallaalallaalal
+
+
 **Discussion Question 2:** How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required? 
 
+Lalallalalalalalalalalalalalalalalalalalalalalalalalalallaalallaalal
+
 # Conclusion 
+
+Lalallalalalalalalalalalalalalalalalalalalalalalalalalallaalallaalal
+
