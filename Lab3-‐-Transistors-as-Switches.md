@@ -29,7 +29,7 @@ Description
 > Picture 2; DC Power Supply
 
 ![image](https://github.com/user-attachments/assets/87a82794-7fe0-425e-9bee-fffc900aed3c)
-> Picture 3; All other testing equipment: resistors, LED, electric motor, NTE 125 diode, 1kΩ potentiometer, TIP31C transistor (no sliding switch)
+> Picture 3; All other testing materials: resistors, LED, electric motor, NTE 125 diode, 1kΩ potentiometer, TIP31C transistor (no sliding switch)
 
 
 # Test Procedures
@@ -82,7 +82,6 @@ At first, we did across without taking right side of LED up & got 18.45mA. Then 
 
 ![image](https://github.com/user-attachments/assets/8e8e09bf-9dae-44a8-b718-3ec75f08083a)
 > Table 4; Controlling LED Current using a Transistor
-
 
 ### 5. 
 
