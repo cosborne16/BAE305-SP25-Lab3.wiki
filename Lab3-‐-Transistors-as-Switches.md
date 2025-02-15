@@ -100,12 +100,11 @@ The results of all five tables above show that
 
 **Discussion Question 2:** The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?  
 
-Lalallalalalalalalalalalalalalalalalalalalalalalalalalallaalallaalal
+Chloe
 
 Use the fine control in the power supply to make sure the transistor is in the saturation region. What should you see happen to IC as you change the voltage? 
 
-Lalallalalalalalalalalalalalalalalalalalalalalalalalalallaalallaalal
-
+Chloe
 
 ### Part 2 Discussion Questions
 
