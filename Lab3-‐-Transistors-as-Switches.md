@@ -1,0 +1,103 @@
+# Laboratory Report for Lab 3 of BAE305 Spring 2024 
+
+# Lab 3 – Transistors as Switches
+
+*By: Chloe Osborne and Emily Mallory*
+
+**Submitted 2/17/2025** 
+
+# Introduction/Summary 
+
+Description 
+
+# Materials/Testing Equipment 
+
+- A Digital Multimeter 
+- A DC Power supply 
+- Resistors: 2.2Ω, 270Ω, 1kΩ 
+- A LED (any type) 
+- A sliding switch (from the Sparkfun inventor’s kit)-> we used a wire, taking it out and putting in back into the breadboard for on and off 
+- An electric motor (from the Sparkfun inventor's kit) 
+- A NTE 125 diode 
+- A 1kΩ trimmer potentiometer 
+- A TIP31C transistor
+
+> Picture 1; Digital Multimeter 
+
+> Picture 2; DC Power Supply
+
+
+# Test Procedures
+  
+This lab is split into two different parts 
+
+## Part 1- LED Driving Circuits 
+
+### Step 1 
+
+
+
+### Step 2 
+
+Step 2 Description 
+
+
+### Step 3 
+
+## Part 2- Motor Driving Circuit 
+
+### Step 1: Build the circuit shown below and
+ 
+
+
+# Results 
+
+### 1. The results obtained for step 1 of this lab are shown in the table below. 
+
+![image](https://github.com/user-attachments/assets/b0cb1bd2-3551-4877-9c69-a72d26db2f1e)
+> Table 1; Values of Resistors, they were measured and recorded, all fall within tolerance
+
+
+### 2. The results obtained for step 2 of this lab are shown in the table below. 
+
+![image](https://github.com/user-attachments/assets/29c9d05f-a001-4da1-ace7-d2a5a3434757)
+> Table 2; Voltage Drop 
+
+At first, we did across without taking right side of LED up & got 18.45mA. Then we took it out then got 11.55mA 
+
+### 3. The results obtained for step 3 of this lab are shown in the table below. 
+
+![image](https://github.com/user-attachments/assets/1ada7846-f158-4e98-b547-654c821f81b4)
+> Table 3;  Measurements on a circuit with an LED Connected Through a Transistor
+
+### 4. The results obtained for step 4 of this lab are shown below. 
+
+![image](https://github.com/user-attachments/assets/8e8e09bf-9dae-44a8-b718-3ec75f08083a)
+> Table 4; Controlling LED Current using a Transistor
+
+
+### 5. 
+
+![image](https://github.com/user-attachments/assets/57b7e87d-8537-422c-a254-60fec114d7ee)
+> Table 5; 
+
+
+### Overall  
+The results of all five tables above show that 
+
+# Discussion 
+
+### Part 1 Discussion Questions 
+
+**Discussion Question 1:** How does the current through the LED compare between circuits 1 and 2?
+
+**Discussion Question 2:** The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?  
+
+Use the fine control in the power supply to make sure the transistor is in the saturation region. What should you see happen to IC as you change the voltage? 
+### Part 2 Discussion Questions
+
+**Discussion Question 1:** What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED? 
+
+**Discussion Question 2:** How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required? 
+
+# Conclusion 
