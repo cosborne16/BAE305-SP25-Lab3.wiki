@@ -40,9 +40,9 @@ This lab is split into two different parts, Part 1 focusing on
 
 ### Step 1: Gather the resistors given and test their actual values vs expected. Make sure they fall in tolerance, making note in Table 1 if they do not.
 
-### Step 2: Build the circuit from the figure below, and measure voltages at each labeled testing point. Record values in Table 2 and use said values to complete the table by using Ohm's Law to calculate the currents through R1.
+### Step 2: Build the circuit from Figure __, and measure voltages at each labeled testing point. Record values in Table 2 and use said values to complete the table by using Ohm's Law to calculate the currents through R1.
 
-### Step 3: 
+### Step 3: Build the circuit from Figure __, and measure the voltages at each labeled testing point. Test point 7 is connected to the 5V DC output, while test point 1 is connected to the main output. Record values in Table __ and use said values to complete the rest of the table by using Ohm's Law to calculate the currents through R1 and R2.
 
 ### Step 4:
 
