@@ -38,9 +38,9 @@ This lab is split into two different parts, Part 1 focusing on
 
 ## Part 1- LED Driving Circuits 
 
-### Step 1: Gather the resistors given and test their actual values vs expected. Make sure they fall in tolerance, making note if they do not.
+### Step 1: Gather the resistors given and test their actual values vs expected. Make sure they fall in tolerance, making note in Table 1 if they do not.
 
-### Step 2: Build the circuit from the figure below, and measure voltages at each labeled testing point. Record values in table ___ and use said values to complete the table by using Ohm's Law to calculate the currents through R1.
+### Step 2: Build the circuit from the figure below, and measure voltages at each labeled testing point. Record values in Table 2 and use said values to complete the table by using Ohm's Law to calculate the currents through R1.
 
 ### Step 3: 
 
