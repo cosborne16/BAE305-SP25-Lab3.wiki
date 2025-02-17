@@ -98,11 +98,11 @@ The results of all five tables above lead to the overall learning takeaway of ho
 
 **Discussion Question 1:** How does the current through the LED compare between circuits 1 and 2?
 
-The current through the LED in circuit 1 is _, while in circuit 2 the current is _. This is because 
+The current through the LED in circuit 1 is 11.55 mA, and in circuit 2 the current is 11.45mA. The current is virtually the same because the circuits are the exact same leading up the the LED. 
 
 **Discussion Question 2:** The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?  
 
-Our measured VCE is ___ compared to the datasheet. This is because... The transistor seems to be operating in...
+Our measured VCE (voltage drop) is 0.001V. This is practically 0 V, which is practically 0.1% of  maximum voltage drop. The transistor seems to be operating NOT in the saturation region because voltage is so low. 
 
 Use the fine control in the power supply to make sure the transistor is in the saturation region. What should you see happen to IC as you change the voltage? 
 
@@ -112,11 +112,11 @@ Changing the voltage causes the IC to ___.
 
 **Discussion Question 1:** What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED? 
 
-The fast setting of the motor caused the voltage drop across the transistor to __
+The fast setting of the motor caused the voltage drop across the transistor (R2?) to be ___. This compares to be the same to the circuit that drove the LED with the voltage drop being ___. 
 
 **Discussion Question 2:** How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required? 
 
-The current going through the fast motor is _. This is __ compared to the current that the LED circuits used because . If the switch..
+The current going through the fast motor is 113.8 mA. This is significantly higher compared to the current of the LED circuit, 11.32 mA. If the switch..
 
 # Conclusion 
 
