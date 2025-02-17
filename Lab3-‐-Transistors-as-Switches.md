@@ -60,30 +60,32 @@ This lab is split into two different parts, Part 1 focusing on
  
 # Results 
 
-### 1. The results obtained for step 1 of this lab are shown in the table below. 
+### 1. The results obtained for  
 
 ![image](https://github.com/user-attachments/assets/b0cb1bd2-3551-4877-9c69-a72d26db2f1e)
-> Table 1; Values of Resistors, they were measured and recorded, all fall within tolerance
+> Table 1; Values of Resistors
+
+They were measured and recorded, all fall within tolerance
 
 
-### 2. The results obtained for step 2 of this lab are shown in the table below. 
+### 2. The results obtained for  
 
 ![image](https://github.com/user-attachments/assets/29c9d05f-a001-4da1-ace7-d2a5a3434757)
 > Table 2; Voltage Drop 
 
 At first, we did across without taking right side of LED up & got 18.45mA. Then we took it out then got 11.55mA 
 
-### 3. The results obtained for step 3 of this lab are shown in the table below. 
+### 3. The results obtained for  
 
 ![image](https://github.com/user-attachments/assets/1ada7846-f158-4e98-b547-654c821f81b4)
 > Table 3;  Measurements on a circuit with an LED Connected Through a Transistor
 
-### 4. The results obtained for step 4 of this lab are shown below. 
+### 4. The results obtained for  
 
 ![image](https://github.com/user-attachments/assets/8e8e09bf-9dae-44a8-b718-3ec75f08083a)
 > Table 4; Controlling LED Current using a Transistor
 
-### 5. 
+### 5. The results obtained for  
 
 ![image](https://github.com/user-attachments/assets/57b7e87d-8537-422c-a254-60fec114d7ee)
 > Table 5; 
@@ -98,13 +100,15 @@ The results of all five tables above show that
 
 **Discussion Question 1:** How does the current through the LED compare between circuits 1 and 2?
 
+The current through the LED in circuit 1 is _, while in circuit 2 the current is _. This is because 
+
 **Discussion Question 2:** The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?  
 
-Chloe
+Our measured VCE is ___ compared to the datasheet. This is because... The transistor seems to be operating in...
 
 Use the fine control in the power supply to make sure the transistor is in the saturation region. What should you see happen to IC as you change the voltage? 
 
-Chloe
+Changing the voltage causes the IC to ___.
 
 ### Part 2 Discussion Questions
 
@@ -114,7 +118,7 @@ The fast setting of the motor caused the voltage drop across the transistor to _
 
 **Discussion Question 2:** How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required? 
 
-Chloe
+The current going through the fast motor is _. This is __ compared to the current that the LED circuits used because . If the switch..
 
 # Conclusion 
 
