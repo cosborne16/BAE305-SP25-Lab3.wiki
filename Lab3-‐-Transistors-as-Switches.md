@@ -60,39 +60,37 @@ This lab is split into two different parts, Part 1 focusing on
  
 # Results 
 
-### 1. The results obtained for  
+### 1. The results obtained for identifying resistor values and measuring all of them using the DMM.
 
 ![image](https://github.com/user-attachments/assets/b0cb1bd2-3551-4877-9c69-a72d26db2f1e)
-> Table 1; Values of Resistors
+> Table 1; Resistance of all resistors used in lab
 
-They were measured and recorded, all fall within tolerance
+They were measured and recorded, and all fall within tolerance.
 
-
-### 2. The results obtained for  
+### 2. The results obtained for this step voltage and current measured (using the DMM) with the switch ON and OFF. This showed directly how voltage through different test points, different components, and through the LED change when switch is ON and OFF. In our case the switch was a wire we had inserted in the breadboard for "ON" and pulled out one side to for measuring "OFF" values. 
 
 ![image](https://github.com/user-attachments/assets/29c9d05f-a001-4da1-ace7-d2a5a3434757)
-> Table 2; Voltage Drop 
+> Table 2; Measurements in a Circuit with an LED directly connected to a a switch- in our case a wire we had in the breadboard for "ON" and pulled one side out for "OFF"
 
-At first, we did across without taking right side of LED up & got 18.45mA. Then we took it out then got 11.55mA 
+At first, we measured current through the LED across the LED itself without taking right side of LED up. This value was 18.45mA. Then we took the measurement the correct way and read 11.55mA. 
 
-### 3. The results obtained for  
+### 3. The results obtained for this step are voltage and current measured (using the DMM) with the switch ON and OFF, very similarly to Step 2, but this is a different circuit with a transistor added. This showed directly how voltage through different test points, different components, and through the LED and R2 current when switch is ON and OFF. 
 
 ![image](https://github.com/user-attachments/assets/1ada7846-f158-4e98-b547-654c821f81b4)
-> Table 3;  Measurements on a circuit with an LED Connected Through a Transistor
+> Table 3;  Measuring voltage drop and current in a circuit with an LED Connected through a transistor
 
-### 4. The results obtained for  
+### 4. The results obtained for this step are using the transistor to dim and brighten the LED and measure (using the DMM) both voltage and current at these dim, midpoint (two times), and bright levels. The table shows the trends of voltage increasing or decreasing at different components and test spots, as well as the LED and R2 increasing as it gets brighter and R2 remaining constant.
 
 ![image](https://github.com/user-attachments/assets/8e8e09bf-9dae-44a8-b718-3ec75f08083a)
-> Table 4; Controlling LED Current using a Transistor
+> Table 4; Controlling LED Brightness using a transistor
 
-### 5. The results obtained for  
+### 5. The results obtained for this step are measuring voltage and current across (using the DMM) with the motor, using the transistor to control the different speeds of the motor for testing. 
 
-![image](https://github.com/user-attachments/assets/57b7e87d-8537-422c-a254-60fec114d7ee)
-> Table 5; 
-
+![image](https://github.com/user-attachments/assets/2bf7188d-6e64-4f85-96ca-796467fd8003)
+> Table 5; Controlling motor speed using the transistor
 
 ### Overall  
-The results of all five tables above show that 
+The results of all five tables above lead to the overall learning takeaway of how transistors are used as switches in both an LED as well as the motor. Table 1, is something we do every lab, to make sure our results reflect the exact resistance of the resistors given. Table 2 is a simple circuit that introduced the concept of the switch and measuring the voltage drop through various points, components, and the current that was through the LED. Table 2 shows ___. Table 3 introduces the transistor but measures voltage drop and current with switch ON and OFF. Table 3 shows ___. Table 4 uses this transistor, that was introduced in Table 3's step, to dim the LED put it at midpoint, and make the LED very bright. Table 4 shows us that ___. Table 5 has the same components of Table 4, but a motor is used instead of an LED, and this introduces the motor controlling the current. Table 5 shows us ____. 
 
 # Discussion 
 
