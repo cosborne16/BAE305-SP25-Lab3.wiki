@@ -8,7 +8,7 @@
 
 # Introduction/Summary 
 
-The goal of this lab is to learn more about diodes, transistors, and potentiometers. We will do this by building several different circuits consisting of different components, such as LED's, motors, switches, and potentiometers. 
+The goal of this lab is to learn more about diodes and transistors. We will do this by building several different circuits consisting of different components, such as LED's, motors, switches, and potentiometers. 
 
 The lab is divided into two main parts: The first is LED Driving Circuits where we will build circuits to operate an LED using a transistor and watch how the transistor operates as a switch and current control device. By measuring voltages and calculating currents, we will analyze the values measured in different operating conditions. The second is the Motor Driving Circuit, where we will use a transistor to control the speed of a motor. By adjusting voltages through a potentiometer, we will observe how transistor behavior affects current flow and motor speed. We will also analyze how these devices behave in different operating modes and compare their effects. By measuring voltages and currents at different specified testing points, we saw how the transistor's operating modes can affect the behaviors of an LED and motor.
 
