@@ -44,11 +44,11 @@ This lab is split into two different parts, Part 1 focusing on
 ![image](https://github.com/user-attachments/assets/a75799ca-38da-40a4-9545-414d829ff90f)
 
 
-### Step 3: Build the circuit from Figure 2, and measure the voltages at each labeled testing point. Test point 7 is connected to the 5V DC output, while test point 1 is connected to the main output. Record values in Table __ and use said values to calculate the currents through LED1 and R2 when switch is both on and off.
+### Step 3: Build the circuit from Figure 2, and measure the voltages at each labeled testing point. Test point 7 is connected to the 5V DC output, while test point 1 is connected to the main output. Record values in Table 3 and use said values to calculate the currents through LED1 and R2 when switch is both on and off.
 ![image](https://github.com/user-attachments/assets/1928ba33-10a5-44f0-8020-cfa33600d986)
 
 
-### Step 4: Build the circuit from Figure 3, and measure the voltages at each labeled test point. Use the potentiometer to change the voltage at Test Point 6 and take the measurements when LED is dim, bright, and at two midpoints. Record values in Table __, and use said values to calculate the currents through LED1, R2, and the gain when LED is dim, bright, and at two midpoints.
+### Step 4: Build the circuit from Figure 3, and measure the voltages at each labeled test point. Use the potentiometer to change the voltage at Test Point 6 and take the measurements when LED is dim, bright, and at two midpoints. Record values in Table 4, and use said values to calculate the currents through LED1, R2, and the gain when LED is dim, bright, and at two midpoints.
 ![image](https://github.com/user-attachments/assets/97d6fee3-9416-4a59-a031-2ef98f518fe1)
 
 
@@ -58,7 +58,7 @@ This lab is split into two different parts, Part 1 focusing on
 ![image](https://github.com/user-attachments/assets/f198c15a-2870-4c8b-bcfc-92fc3330fed8)
 
 
-### Step 2: Record the voltages across the different test points and the currents through the components M1, R2, and the gain.
+### Step 2: Record the voltages across the different test points in Table 5 and the currents through the components M1, R2, and the gain.
 
  
 # Results 
