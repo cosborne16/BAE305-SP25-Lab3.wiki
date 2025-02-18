@@ -38,9 +38,9 @@ The lab is divided into two main parts: The first is LED Driving Circuits where 
   
 ## Part 1- LED Driving Circuits 
 
-### Step 1: Gather the resistors given and test their actual values vs expected. Make sure they fall in tolerance, making note in Table 1 if they do not.
+### Step 1: Gather the resistors given and test their actual values vs expected. Make sure they fall in tolerance, making note if they do not.
 
-### Step 2: Build the circuit from Figure 1, and measure voltages at each labeled testing point. Record values in Table 2 and use said values to calculate the currents through LED1 when switch is both on and off.
+### Step 2: Build the circuit from Figure 1, and measure voltage drop at each labeled testing point. Record values in Table 2 and use said values to calculate the currents through LED1 when switch is both on and off.
 ![image](https://github.com/user-attachments/assets/a75799ca-38da-40a4-9545-414d829ff90f)
 
 > Figure 1: An LED connected directly to a switch.
@@ -48,7 +48,7 @@ The lab is divided into two main parts: The first is LED Driving Circuits where 
 ![image](https://github.com/user-attachments/assets/e9b5776d-6612-4e5e-83e5-f87d89cb58d1)
 > Picture 4; Figure 1 circuit
 
-### Step 3: Build the circuit from Figure 2, and measure the voltages at each labeled testing point. Test point 7 is connected to the 5V DC output, while test point 1 is connected to the main output. Record values in Table 3 and use said values to calculate the currents through LED1 and R2 when switch is both on and off.
+### Step 3: Build the circuit from Figure 2, and measure the voltage drop at each labeled testing point. Test point 7 is connected to the 5V DC output, while test point 1 is connected to the main output. Record values in Table 3 and use said values to calculate the currents through LED1 and R2 when switch is both on and off.
 ![image](https://github.com/user-attachments/assets/1928ba33-10a5-44f0-8020-cfa33600d986)
 
 > Figure 2: LED driven by a transistor with a fixed current.
@@ -56,23 +56,22 @@ The lab is divided into two main parts: The first is LED Driving Circuits where 
 ![image](https://github.com/user-attachments/assets/fdbad989-f640-482f-9b67-2ea1855d7bda)
 > Picture 5; Circuit based off figure 2
 
-### Step 4: Build the circuit from Figure 3, and measure the voltages at each labeled test point. Use the potentiometer to change the voltage at Test Point 6 and take the measurements when LED is dim, bright, and at two midpoints. Record values in Table 4, and use said values to calculate the currents through LED1, R2, and the gain when LED is dim, bright, and at two midpoints.
+### Step 4: Build the circuit from Figure 3, and measure the voltage drop at each labeled test point. Use the potentiometer to change the voltage at Test Point 6 and take the measurements when LED is dim, bright, and at two midpoints. Record values in Table 4, and use said values to calculate the currents through LED1, R2, and the gain when LED is dim, bright, and at two midpoints.
+
 ![image](https://github.com/user-attachments/assets/97d6fee3-9416-4a59-a031-2ef98f518fe1)
-
 > Figure 3: Controlling LED current using a transistor.
-
 
 ## Part 2- Motor Driving Circuit 
 
-### Step 1: Build the circuit from Figure 4, and measure the voltages at each labeled test point. Take the slow motor measurements at the lowest voltage at Test Point 6 by changing the potentiometer to where the motor appears to spin the slowest Take the fast motor measurements at the lowest voltage at Test Point 6 by changing the potentiometer to where the motor appears to spin the fastest. 
-![image](https://github.com/user-attachments/assets/f198c15a-2870-4c8b-bcfc-92fc3330fed8)
+### Step 1: Build the circuit from Figure 4, and measure the voltage drop at each labeled test point. Take the slow motor measurements at the lowest voltage at Test Point 6 by changing the potentiometer to where the motor appears to spin the slowest. Take the fast motor measurements at the lowest voltage at Test Point 6 by changing the potentiometer to where the motor appears to spin the fastest. 
 
+![image](https://github.com/user-attachments/assets/f198c15a-2870-4c8b-bcfc-92fc3330fed8)
 > Figure 4: Controlling motor current and speed using a transistor.
 
 ![image](https://github.com/user-attachments/assets/458df599-bd0e-422e-968a-ab4d47ea151b)
 > Picture 6; Circuit based off Figure 4
 
-### Step 2: Record the voltages across the different test points in Table 5 and the currents through the components M1, R2, and the gain.
+### Step 2: Record the voltage drop across the different test points in Table 5 and the currents through the components M1, R2, and the gain.
 
  
 # Results 
@@ -84,24 +83,24 @@ The lab is divided into two main parts: The first is LED Driving Circuits where 
 
 They were measured and recorded, and all fall within tolerance.
 
-### 2. The results obtained for this step voltage and current measured (using the DMM) with the switch ON and OFF. This showed directly how voltage through different test points, different components, and through the LED change when switch is ON and OFF. In our case the switch was a wire we had inserted in the breadboard for "ON" and pulled out one side to for measuring "OFF" values. 
+### 2. The results obtained for this step are the voltage drop and current measured (using the DMM) with the switch ON and OFF. This showed directly how voltage drop through different test points, different components, and through the LED change when switch is ON and OFF. In our case the switch was a wire we had inserted in the breadboard for "ON" and pulled out one side to for measuring "OFF" values. 
 
 ![image](https://github.com/user-attachments/assets/29c9d05f-a001-4da1-ace7-d2a5a3434757)
 > Table 2; Measurements in a Circuit with an LED directly connected to a a switch- in our case a wire we had in the breadboard for "ON" and pulled one side out for "OFF"
 
 At first, we measured current through the LED across the LED itself without taking right side of LED up. This value was 18.45mA. Then we took the measurement the correct way and read 11.55mA. 
 
-### 3. The results obtained for this step are voltage and current measured (using the DMM) with the switch ON and OFF, very similarly to Step 2, but this is a different circuit with a transistor added. This showed directly how voltage through different test points, different components, and through the LED and R2 current when switch is ON and OFF. 
+### 3. The results obtained for this step are the voltage drop and current measured (using the DMM) with the switch ON and OFF, very similarly to Step 2, but this is a different circuit with a transistor added. This showed directly how voltage through different test points, different components, and through the LED and R2 current when switch is ON and OFF. 
 
 ![image](https://github.com/user-attachments/assets/1ada7846-f158-4e98-b547-654c821f81b4)
 > Table 3;  Measuring voltage drop and current in a circuit with an LED Connected through a transistor
 
-### 4. The results obtained for this step are using the transistor to dim and brighten the LED and measure (using the DMM) both voltage and current at these dim, midpoint (two times), and bright levels. The table shows the trends of voltage increasing or decreasing at different components and test spots, as well as the LED and R2 increasing as it gets brighter and R2 remaining constant.
+### 4. The results obtained for this step are using the transistor to dim and brighten the LED and measure (using the DMM) both voltage drop and current at these dim, midpoint (two times), and bright levels. The table shows the trends of voltage drop increasing or decreasing at different components and test spots, as well as the LED and R2 increasing as it gets brighter and R2 remaining constant.
 
 ![image](https://github.com/user-attachments/assets/8e8e09bf-9dae-44a8-b718-3ec75f08083a)
 > Table 4; Controlling LED Brightness using a transistor
 
-### 5. The results obtained for this step are measuring voltage and current across (using the DMM) with the motor, using the transistor to control the different speeds of the motor for testing. 
+### 5. The results obtained for this step are measuring voltage drop and current through two components (using the DMM), using the transistor to control the different speeds of the motor for testing. 
 
 ![image](https://github.com/user-attachments/assets/2bf7188d-6e64-4f85-96ca-796467fd8003)
 > Table 5; Controlling motor speed using the transistor
