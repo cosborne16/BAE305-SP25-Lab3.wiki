@@ -45,11 +45,16 @@ The lab is divided into two main parts: The first is LED Driving Circuits where 
 
 > Figure 1: An LED connected directly to a switch.
 
+![image](https://github.com/user-attachments/assets/e9b5776d-6612-4e5e-83e5-f87d89cb58d1)
+> Picture 4; Figure 1 circuit
 
 ### Step 3: Build the circuit from Figure 2, and measure the voltages at each labeled testing point. Test point 7 is connected to the 5V DC output, while test point 1 is connected to the main output. Record values in Table 3 and use said values to calculate the currents through LED1 and R2 when switch is both on and off.
 ![image](https://github.com/user-attachments/assets/1928ba33-10a5-44f0-8020-cfa33600d986)
 
 > Figure 2: LED driven by a transistor with a fixed current.
+
+![image](https://github.com/user-attachments/assets/fdbad989-f640-482f-9b67-2ea1855d7bda)
+> Picture 5; Circuit based off figure 2
 
 ### Step 4: Build the circuit from Figure 3, and measure the voltages at each labeled test point. Use the potentiometer to change the voltage at Test Point 6 and take the measurements when LED is dim, bright, and at two midpoints. Record values in Table 4, and use said values to calculate the currents through LED1, R2, and the gain when LED is dim, bright, and at two midpoints.
 ![image](https://github.com/user-attachments/assets/97d6fee3-9416-4a59-a031-2ef98f518fe1)
@@ -64,6 +69,8 @@ The lab is divided into two main parts: The first is LED Driving Circuits where 
 
 > Figure 4: Controlling motor current and speed using a transistor.
 
+![image](https://github.com/user-attachments/assets/458df599-bd0e-422e-968a-ab4d47ea151b)
+> Picture 6; Circuit based off Figure 4
 
 ### Step 2: Record the voltages across the different test points in Table 5 and the currents through the components M1, R2, and the gain.
 
@@ -100,7 +107,7 @@ At first, we measured current through the LED across the LED itself without taki
 > Table 5; Controlling motor speed using the transistor
 
 ![image](https://github.com/user-attachments/assets/7dfff55a-febb-4215-a492-c78f947fbae3)
-> Picture 4; Measuring voltage of one of the circuits
+> Picture 7; Measuring voltage of Figure 2
 
 # Discussion 
 
