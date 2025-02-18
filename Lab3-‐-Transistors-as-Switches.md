@@ -130,5 +130,7 @@ The current going through the fast motor is 113.8 mA. This is significantly high
 
 # Conclusion 
 
-Emily
+In this lab, we explored how transistors work by using them to control an LED and a motor. We measured voltages and currents to see how transistors allow us to adjust brightness and motor speed. Instead of simply turning things on and off, transistors let us control the amount of electricity flowing through a circuit at any given time. Through our measurements, we observed that when transistors are used correctly, they are very effective in allowing us to handle larger currents.
+
+Overall, this lab showed how important transistors are in electronics. They help regulate power, making them helpful in everything from small circuits to complicated systems that will be used in our future. By understanding their behavior, we can design better circuits for different applications.
 
