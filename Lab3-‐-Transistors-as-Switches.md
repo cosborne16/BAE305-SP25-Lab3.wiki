@@ -36,8 +36,6 @@ The lab is divided into two main parts: The first is LED Driving Circuits where 
 
 # Test Procedures
   
-This lab is split into two different parts, Part 1 focusing on 
-
 ## Part 1- LED Driving Circuits 
 
 ### Step 1: Gather the resistors given and test their actual values vs expected. Make sure they fall in tolerance, making note in Table 1 if they do not.
@@ -101,8 +99,8 @@ At first, we measured current through the LED across the LED itself without taki
 ![image](https://github.com/user-attachments/assets/2bf7188d-6e64-4f85-96ca-796467fd8003)
 > Table 5; Controlling motor speed using the transistor
 
-### Overall  
-The results of all five tables above lead to the overall learning takeaway of how transistors are used as switches in both an LED as well as the motor. Table 1, is something we do every lab, to make sure our results reflect the exact resistance of the resistors given. Table 2 is a simple circuit that introduced the concept of the switch and measuring the voltage drop through various points, components, and the current that was through the LED. Table 2 shows ___. Table 3 introduces the transistor but measures voltage drop and current with switch ON and OFF. Table 3 shows ___. Table 4 uses this transistor, that was introduced in Table 3's step, to dim the LED put it at midpoint, and make the LED very bright. Table 4 shows us that ___. Table 5 has the same components of Table 4, but a motor is used instead of an LED, and this introduces the motor controlling the current. Table 5 shows us ____. 
+![image](https://github.com/user-attachments/assets/7dfff55a-febb-4215-a492-c78f947fbae3)
+> Picture 4; Measuring voltage of one of the circuits
 
 # Discussion 
 
@@ -118,17 +116,17 @@ Our measured VCE (voltage drop) is 0.001V. This is practically 0 V, which is pra
 
 Use the fine control in the power supply to make sure the transistor is in the saturation region. What should you see happen to IC as you change the voltage? 
 
-Changing the voltage causes the IC to ___.
+Changing the voltage causes the IC to increase as it gets to the saturation stage, but overall should be the same constant value. 
 
 ### Part 2 Discussion Questions
 
 **Discussion Question 1:** What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED? 
 
-The fast setting of the motor caused the voltage drop across the transistor (R2?) to be ___. This compares to be the same to the circuit that drove the LED with the voltage drop being ___. 
+The fast setting of the motor caused the voltage drop across the transistor to be 4.617 V. This compares to be the higher than the circuit that drove the LED with the voltage drop being 1.870 V. 
 
 **Discussion Question 2:** How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required? 
 
-The current going through the fast motor is 113.8 mA. This is significantly higher compared to the current of the LED circuit, 11.32 mA. If the switch..
+The current going through the fast motor is 113.8 mA. This is significantly higher compared to the current of the LED circuit, 11.32 mA. The switch would have to be the transistor switch, because the motor has more power, which is more current and resistance going through the circuit. The transistor switch is needed to be able to turn on and off and not just running.
 
 # Conclusion 
 
